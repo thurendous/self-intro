@@ -1,6 +1,3 @@
-// Usage: node scripts/verify-export.mjs <exportDir> <expectedBasePath|root> [siteUrl]
-// With siteUrl, also asserts the canonical, og:url and favicon for that origin. Without it, asserts none is emitted.
-// Scans a static export for public email addresses and checks root-relative asset URLs.
 // Prints sanitized pass/fail lines only. Matches are never echoed.
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
