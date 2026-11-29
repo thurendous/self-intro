@@ -3,8 +3,6 @@ import { describe, expect, it } from "vitest";
 import Home from "@/app/page";
 import { sectionIds } from "@/lib/siteData";
 
-// These are structural contracts on server-rendered markup (default language).
-// They do not replace browser checks of layout, contrast, focus rings or motion.
 const html = renderToStaticMarkup(<Home />);
 
 describe("accessibility structure", () => {

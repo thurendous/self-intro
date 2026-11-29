@@ -8,7 +8,6 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  // The default lives in lib/site.mjs. Production sets SITE_BASE_PATH=/ in the deploy workflow (see README).
   ...(basePath ? { basePath } : {}),
 };
 
