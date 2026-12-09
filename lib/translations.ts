@@ -65,8 +65,8 @@ const en = {
       jpycWatcher: {
         name: "JPYC Watcher",
         summary:
-          "A dashboard for JPYC pools on Ethereum, Polygon, Avalanche and Kaia, with TVL, 24h volume and estimated APY synced hourly, plus history charts for each pool.",
-        note: "APY figures are estimates, not guaranteed returns.",
+          "A dashboard for JPYC pools on Ethereum, Polygon, Avalanche and Kaia, with TVL, 24h volume and estimated APY synced hourly, plus history charts for each pool. It also has a gasless transfer page: you sign a JPYC transfer and a relayer pays the gas.",
+        note: "APY figures are estimates, not guaranteed returns. Gasless transfer is testnet only (Polygon Amoy, Avalanche Fuji).",
       },
       recom: {
         name: "RecoM",
@@ -183,8 +183,8 @@ const ja: Translation = {
       jpycWatcher: {
         name: "JPYC Watcher",
         summary:
-          "Ethereum、Polygon、Avalanche、KaiaのJPYCプールについて、TVL・24時間取引量・推定APYを1時間ごとに同期して表示し、プールごとの履歴チャートも見られるダッシュボード。",
-        note: "APYは推定値であり、収益を保証するものではありません。",
+          "Ethereum、Polygon、Avalanche、KaiaのJPYCプールについて、TVL・24時間取引量・推定APYを1時間ごとに同期して表示し、プールごとの履歴チャートも見られるダッシュボード。署名するだけでリレイヤーがガス代を負担する、JPYCのガスレス送金ページもあります。",
+        note: "APYは推定値であり、収益を保証するものではありません。ガスレス送金はテストネット（Polygon Amoy、Avalanche Fuji）のみ対応です。",
       },
       recom: {
         name: "RecoM",
@@ -297,8 +297,8 @@ const zh: Translation = {
       jpycWatcher: {
         name: "JPYC Watcher",
         summary:
-          "查看以太坊、Polygon、Avalanche 和 Kaia 上 JPYC 资金池 TVL、24 小时交易量和预估 APY 的仪表盘，每小时同步，每个池都有历史图表。",
-        note: "APY 为预估值，不代表保证收益。",
+          "查看以太坊、Polygon、Avalanche 和 Kaia 上 JPYC 资金池 TVL、24 小时交易量和预估 APY 的仪表盘，每小时同步，每个池都有历史图表。另有 JPYC 免 Gas 转账页面：只需签名，由中继方代付 Gas。",
+        note: "APY 为预估值，不代表保证收益。免 Gas 转账仅支持测试网（Polygon Amoy、Avalanche Fuji）。",
       },
       recom: {
         name: "RecoM",

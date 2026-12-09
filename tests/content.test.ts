@@ -117,6 +117,12 @@ describe("product links", () => {
     }
   });
 
+  it("states that JPYC Watcher gasless transfer is testnet only", () => {
+    expect(translations.en.products.items.jpycWatcher.note).toMatch(/testnet only/i);
+    expect(translations.ja.products.items.jpycWatcher.note).toContain("テストネット");
+    expect(translations.zh.products.items.jpycWatcher.note).toContain("测试网");
+  });
+
   it("keeps RecoM copy to verified features and avoids family wording for the Space", () => {
     for (const lang of langs) {
       const { name, summary, note } = translations[lang].products.items.recom;
