@@ -234,10 +234,10 @@ main:focus {
 
 .hero-name {
   font-family: var(--serif);
-  font-size: clamp(3.75rem, 14vw, 10rem);
+  font-size: clamp(2.75rem, 8vw, 5.5rem);
   font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: -0.03em;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
 }
 
 .hero-line {
